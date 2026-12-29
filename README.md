@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة earthengine للغة APL
 
 محرك الأرض. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ee`.
